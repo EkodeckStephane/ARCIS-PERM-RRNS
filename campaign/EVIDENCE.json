@@ -1,0 +1,21 @@
+{
+  "previous_manifest_verified": 27,
+  "unchanged_prior_files_in_package": 20,
+  "tests": 86,
+  "log": "TESTS_FINAL.log",
+  "test_scope": "local synthetic and generated image fingerprint/PZM tests",
+  "checkpoint_sha256": {
+    "encoder_seed_211": "5648aabeeeb5e486000ed29daf7f8cca48655b93a6dc4b97cb5827c4fc96dea3",
+    "encoder_seed_131": "92ba26ed661126ef15f0a66abc79ebdd27f300005b17fd58599c1f9e5300b096",
+    "encoder_seed_157": "32202e45e79c146ad90695276849a3cdb0351ba6ccfd94ccf3c376eba52aa0d8",
+    "encoder_seed_181": "c9e8a82e606f2839bc3515549b7803ae15ead9c2324769409c35db02b419b4f5",
+    "encoder_seed_241": "e6c5a2d2712d5841c13a6c8d4216b14247f1a12d6166fe707f8e084e61471bde"
+  },
+  "fresh_execution": "NOT_RUN",
+  "external_corpus": "NOT_ACQUIRED",
+  "checkout": "DNS_FAILED_LOCAL",
+  "baseline": "candidate, not certified",
+  "freeze": "NO_GO",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

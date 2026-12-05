@@ -1,0 +1,18 @@
+# ARCIS-PERM-RRNS — préparation groupée des banques externes
+
+Périmètre : calibration uniquement, sans lecture de résultats fresh ni calcul des transformations confirmatoires. Le runner confirmatoire précédent reste verrouillé. Aucun changement GitHub. La méthode proposée reste ARCIS-PERM-RRNS, Discover Computing V1.
+
+## Exécution
+Utiliser ARCIS_P4_BANKS.ipynb sur Colab CPU, un seul runtime à la fois. Les cinq checkpoints et le manifeste VOC sont embarqués; l'archive VOC trainval acquise au préflight est réutilisée sur Drive, SHA256 et MD5 contrôlés. Le notebook reconstruit le checkout gelé, installe les versions de référence et exécute les tests. Puis il prépare les 7000 couvertures, les statistiques propres, un CID Guo–Ping candidat L8 et les cinq banques, sans entraîner de modèle. L'échec d'une seed ou du CID est documenté et les autres seeds sont tentées. Les tests de calibration ne sont pas des essais de récupération du message.
+
+Les caches et banques sont conservés dans `MyDrive/ARCIS_P4_BANKS_STATE/<preparation_id>/`. Le dossier est lié au profil numérique effectif et aux empreintes. Un environnement différent crée un nouveau dossier; ne pas réunir des caches hétérogènes. Le profil exige AVX2, MKLDNN activé, batch16 et un thread. L'extraction est réalisée par blocs 256 images. Pour une seed : 28 blocs par condition, 364 blocs; cinq seeds : 1820 blocs. Les fichiers temporaires abandonnés identifiables sont préservés à l'extérieur du cache; tout fichier inconnu ou corruption provoque un arrêt de la seed. Le stockage Drive ne constitue pas une garantie transactionnelle contre les interruptions physiques ou les modifications adverses. Un seul écrivain par dossier.
+
+Relancer le même notebook en cas d'interruption; les blocs valides et banques déjà complètes sont réutilisés si le contrat numérique et les sources sont inchangés. Les preuves et journaux sont sauvegardés sur Drive pendant la préparation. Envoyer seulement `ARCIS_P4_BANKS_REPORTS.zip`, pas les banques volumineuses. Un rapport partiel doit rester interprété comme tel. La construction des banques n'autorise jamais les essais confirmatoires.
+
+## Vérifications locales
+`PYTHONPATH=src:. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 pytest -q tests test_bank_preparation.py test_calibration_cache.py test_steganalysis_contract.py`
+96 tests PASS dans ce runtime (voir TEST_ALL.log). La nouvelle publication de banque utilise des fixtures synthétiques de projection et de groupes; le véritable pipeline de projection est à tester sur Colab. Aucun résultat d'évaluation VOC n'est inclus. Le test du vrai checkpoint 181 sur 17 images générées est dans le dossier précédent, pas recompté ici. Les cinq poids sont vérifiés contre les SHA256 historiques.
+
+## Obligations encore ouvertes
+Stéganalyse : module de caractéristiques observables et évaluation d'un classifieur gelé testé sur synthétique. Il faut construire et contrôler les sessions de développement réelles, geler le détecteur et les partitions, évaluer sur VOC sans réajuster. Le contrôle uniforme est artificiel, ne représente pas un trafic humain. Pas de garantie d'indétectabilité. Les métadonnées du transport sont une surface distincte.
+Baselines : Guo–Ping candidat uniquement, choix numériques indépendants non certifiés auteurs; L8 commun, L12 seulement diagnostic de cardinalité, pas de comparaison de robustesse. Les autres reproductions restent ouvertes. Avant autorisation P4 : geler transformations et unités, compléter baselines/ablations et stéganalyse, raccorder extraction test au runner, valider protocole de transport et sources, sceller un manifeste d'exécution complet. Le runner final reste à achever.

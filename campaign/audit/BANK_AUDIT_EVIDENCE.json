@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "preparation_id": "4f75c151cdb8f7c1efd42ee46b3bc7f208d309dc3887399464d5b9cce1c89f40",
+  "bundle_sha": "29df883e7c5f93e46f582b0900e7eef6f2e01be8dde4ccbfd04fcde58c4c12c4",
+  "bundle_files": 47,
+  "report_hashes_verified": [
+    "BANK_PREPARATION_STATUS.json",
+    "SEED_131_CACHE_AUDIT.json",
+    "SEED_157_CACHE_AUDIT.json",
+    "SEED_181_CACHE_AUDIT.json",
+    "SEED_211_CACHE_AUDIT.json",
+    "SEED_241_CACHE_AUDIT.json",
+    "STATUS.json"
+  ],
+  "bank_results": [
+    {
+      "seed": 131,
+      "sha256": "47b71c1a8bd90d25386fa43af7d9a498b2b5ddc0899cfe538154fcbc9709641f",
+      "bytes": 61219559,
+      "bank_sha": "fe8435fc9540db75d00818dcd79ad6975f557eab5cba1c88a17f43b347197e38",
+      "projection": "random_02",
+      "chunks": 364,
+      "stable_count": 4179,
+      "calibration_image_errors": [
+        110,
+        150,
+        229,
+        328,
+        332,
+        717,
+        268,
+        452,
+        1288,
+        2281,
+        401,
+        888
+      ],
+      "group_count": 1400,
+      "status": "PASS"
+    },
+    {
+      "seed": 157,
+      "sha256": "1e90a8a5c2e0ca2228035a782457d0b70bdccc1110470c17f3f8bdd80065120f",
+      "bytes": 58130637,
+      "bank_sha": "2bd3594c4f290a4b67b7beae4b1c71906a3d1f1b807830d4f0da2bcab5793364",
+      "projection": "random_22",
+      "chunks": 364,
+      "stable_count": 3816,
+      "calibration_image_errors": [
+        130,
+        224,
+        377,
+        883,
+        97,
+        319,
+        69,
+        124,
+        1452,
+        2625,
+        443,
+        758
+      ],
+      "group_count": 1400,
+      "status": "PASS"
+    },
+    {
+      "seed": 181,
+      "sha256": "ce7f4ff9f5cd213aa8401cb2164c9591220feb06711c2ce34241b4c115a92e9b",
+      "bytes": 59673582,
+      "bank_sha": "1b7396236522aac31e01873b4e8a5c0e962d0c1bdcde8f861b4a7ae78603f0db",
+      "projection": "random_05",
+      "chunks": 364,
+      "stable_count": 3789,
+      "calibration_image_errors": [
+        43,
+        64,
+        230,
+        247,
+        131,
+        288,
+        64,
+        123,
+        1533,
+        2739,
+        551,
+        1118
+      ],
+      "group_count": 1400,
+      "status": "PASS"
+    },
+    {
+      "seed": 211,
+      "sha256": "aad0fcee6e4585eb41417b893443f5bfd92dfe2cfbfe7150345b4a2c7e94aac3",
+      "bytes": 59804636,
+      "bank_sha": "91ec680545e8e9f87ee4f177f83f476f08f397442841abce83ed69b31a99b928",
+      "projection": "random_22",
+      "chunks": 364,
+      "stable_count": 4201,
+      "calibration_image_errors": [
+        136,
+        220,
+        192,
+        311,
+        466,
+        1080,
+        311,
+        586,
+        1059,
+        2052,
+        286,
+        621
+      ],
+      "group_count": 1400,
+      "status": "PASS"
+    },
+    {
+      "seed": 241,
+      "sha256": "71fe31c847720a39453c35397d32fd252ef5d76cb25bcab9729bd90c50893271",
+      "bytes": 59702640,
+      "bank_sha": "d6e1d305242e634e85a7e803c10ea01a7c9fffae4b36bb3383768ad2843a878b",
+      "projection": "random_04",
+      "chunks": 364,
+      "stable_count": 4228,
+      "calibration_image_errors": [
+        71,
+        111,
+        211,
+        251,
+        94,
+        252,
+        63,
+        88,
+        1314,
+        2433,
+        493,
+        872
+      ],
+      "group_count": 1400,
+      "status": "PASS"
+    }
+  ],
+  "guo": {
+    "sha256": "6cad87fb870deb6b8dc02dd180cb186e57f0f0e6cc84faf7478e011b2035eb90",
+    "distinct_vectors": 1002,
+    "clean_representatives_verified": 256
+  },
+  "visual_sha": "993e0b4b3585160d670a91c6e66e7cfe7df3a821331b3522f4ccfd209ac83252",
+  "limitations": [
+    "No independent recomputation of embeddings or cache chunk bytes; cache audit manifests checked against snapshot source commitments.",
+    "No confirmatory transformations or workload results evaluated.",
+    "No baseline fidelity certification."
+  ]
+}

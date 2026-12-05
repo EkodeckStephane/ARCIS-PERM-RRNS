@@ -1,0 +1,22 @@
+{
+  "src/narcis/__init__.py": "0ba9eaf4ea71aa0af3fc7f1a2813f7b84eaf343f8d3f2e8462b2205283fde5cd",
+  "src/narcis/attacks.py": "e9cace1f95ca95fab09298c1b765b891a7ccde27a20f187a7a6c7af5e541edec",
+  "src/narcis/augment.py": "5de39179ff3fac4baa9c4411ec69dddca71218a933eaab1bfad7e437adb02fc9",
+  "src/narcis/benchmark.py": "78c02075045db6f818c838a59c20ccebf163b486f943e2bda872502e0a77389c",
+  "src/narcis/coding.py": "daa3b3a382916781555161133580b376e752e85db760fc8926622a3a033fbbc6",
+  "src/narcis/config.py": "74480032532895c0f794745dac8cbdce7a0e6ae669888bb50e283b7250da4c66",
+  "src/narcis/data.py": "d03071ff1e6aba5d4dcbff46c98b8361e96a1052293a6b2c2260d4d46f15d18f",
+  "src/narcis/distribution_selection.py": "33dcc3553817548ac5f01cdcde6fe348aa5aa217ec7ebfb36f0ba77dd4079e75",
+  "src/narcis/evaluation.py": "45dcff997b8b7e9d1f46f7de08bb84440b0112a0cf54219d9d58f308eb6ccde2",
+  "src/narcis/glcm.py": "bdbc4bbbb6441fde5729788ce5334207af0a82567488ad02cc4055bf10a44ccb",
+  "src/narcis/group_bank.py": "a3d4b68b943a94f5b2900bb8f68e6e8b6b02f978231b66c68f6933dcc1631c87",
+  "src/narcis/group_bank_projection.py": "1d2431c3a2ebe8a753e8b5a2e43a117d021f69ff697f0273f16bbffac04acc05",
+  "src/narcis/group_bank_protocol.py": "7bc19e03a5f3a11746cbd5a07ebafd282a7b51ccac7299fb6dc86db358edec3f",
+  "src/narcis/index.py": "04062af30bb82f2e4c814b57aa93823d390a533db88f3e0962446ff4ae36850e",
+  "src/narcis/model.py": "cdb36f95c632ea83e6e37997dc81564a97db66138ea56baa7cdec2992c35e433",
+  "src/narcis/protocol.py": "223d07602922e47c0233de01f4f58c846845c778a2fc276e55fec1f21930b13f",
+  "src/narcis/security.py": "a1cfdc98aea6be5f61820bca555b7158d1ce575cd858123729ef52f956ead8bb",
+  "src/narcis/selection.py": "b801d4258fa0b4660c9082e08b16cc9d9d8f7c6cc3f55f394a32169f6d5642cc",
+  "src/narcis/tomm_evaluation.py": "a224ea6de11e3e2f8e8e2cc7393a4f70d3409fa32498ae345214880c8b640f38",
+  "src/narcis/training.py": "c7c42279b88f80ff0cbf299f91c03615ea4f3eb2bf2202822abfda816d662cde"
+}

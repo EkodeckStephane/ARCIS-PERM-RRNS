@@ -1,0 +1,47 @@
+{
+  "sha256": "56239e8087720ced4f11d5fae52be87c55f1b6b10e82524ae37b1a1c1cc661e5",
+  "stats": [
+    {
+      "seed": 131,
+      "emissions": 30,
+      "image_occurrences": 11200,
+      "unique_images": 5595,
+      "required_test_descriptors": 72735,
+      "full_matrix_test_descriptors": 91000
+    },
+    {
+      "seed": 157,
+      "emissions": 30,
+      "image_occurrences": 11200,
+      "unique_images": 5680,
+      "required_test_descriptors": 73840,
+      "full_matrix_test_descriptors": 91000
+    },
+    {
+      "seed": 181,
+      "emissions": 30,
+      "image_occurrences": 11200,
+      "unique_images": 5725,
+      "required_test_descriptors": 74425,
+      "full_matrix_test_descriptors": 91000
+    },
+    {
+      "seed": 211,
+      "emissions": 30,
+      "image_occurrences": 11200,
+      "unique_images": 5710,
+      "required_test_descriptors": 74230,
+      "full_matrix_test_descriptors": 91000
+    },
+    {
+      "seed": 241,
+      "emissions": 30,
+      "image_occurrences": 11200,
+      "unique_images": 5715,
+      "required_test_descriptors": 74295,
+      "full_matrix_test_descriptors": 91000
+    }
+  ],
+  "total_test_descriptors": 369525,
+  "full_matrix_test_descriptors": 455000
+}

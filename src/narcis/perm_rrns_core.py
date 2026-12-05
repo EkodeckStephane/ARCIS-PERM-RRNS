@@ -38,7 +38,9 @@ def mr_rank(p):
         s=p[m-1]; j=inv[m-1]; p[m-1],p[j]=p[j],p[m-1]; inv[s],inv[m-1]=inv[m-1],inv[s]
         return s+m*rec(m-1)
     return rec(n)
-PERMS=tuple(tuple(mr_unrank(5,r)) for r in range(64))
+# Frozen ordering selected by the predeclared P3 development rule.
+CODEBOOK_ID="ARCIS-CYCLIC-PREFIX-64"
+PERMS=((0, 1, 2, 3, 4), (1, 2, 3, 4, 0), (2, 3, 4, 0, 1), (3, 4, 0, 1, 2), (4, 0, 1, 2, 3), (0, 1, 2, 4, 3), (1, 2, 3, 0, 4), (2, 3, 4, 1, 0), (3, 4, 0, 2, 1), (4, 0, 1, 3, 2), (0, 1, 3, 2, 4), (1, 2, 4, 3, 0), (2, 3, 0, 4, 1), (3, 4, 1, 0, 2), (4, 0, 2, 1, 3), (0, 1, 3, 4, 2), (1, 2, 4, 0, 3), (2, 3, 0, 1, 4), (3, 4, 1, 2, 0), (4, 0, 2, 3, 1), (0, 1, 4, 2, 3), (1, 2, 0, 3, 4), (2, 3, 1, 4, 0), (3, 4, 2, 0, 1), (4, 0, 3, 1, 2), (0, 1, 4, 3, 2), (1, 2, 0, 4, 3), (2, 3, 1, 0, 4), (3, 4, 2, 1, 0), (4, 0, 3, 2, 1), (0, 2, 1, 3, 4), (1, 3, 2, 4, 0), (2, 4, 3, 0, 1), (3, 0, 4, 1, 2), (4, 1, 0, 2, 3), (0, 2, 1, 4, 3), (1, 3, 2, 0, 4), (2, 4, 3, 1, 0), (3, 0, 4, 2, 1), (4, 1, 0, 3, 2), (0, 2, 3, 1, 4), (1, 3, 4, 2, 0), (2, 4, 0, 3, 1), (3, 0, 1, 4, 2), (4, 1, 2, 0, 3), (0, 2, 3, 4, 1), (1, 3, 4, 0, 2), (2, 4, 0, 1, 3), (3, 0, 1, 2, 4), (4, 1, 2, 3, 0), (0, 2, 4, 1, 3), (1, 3, 0, 2, 4), (2, 4, 1, 3, 0), (3, 0, 2, 4, 1), (4, 1, 3, 0, 2), (0, 2, 4, 3, 1), (1, 3, 0, 4, 2), (2, 4, 1, 0, 3), (3, 0, 2, 1, 4), (4, 1, 3, 2, 0), (0, 3, 1, 2, 4), (1, 4, 2, 3, 0), (2, 0, 3, 4, 1), (3, 1, 4, 0, 2))
 
 def _primes():
     return tuple(x for x in range(2,512) if all(x%d for d in range(2,int(x**.5)+1)))
@@ -60,7 +62,7 @@ def config(source_bytes,r=R):
     bits=8*source_bytes
     for k in range(1,len(PRIMES)-r+1):
         sel=PRIMES[-(k+r):]
-        if sum(math.log2(m) for m in sel[:k])>=bits:return Config(source_bytes,k,r,sel)
+        if math.prod(sel[:k]) >= (1 << bits):return Config(source_bytes,k,r,sel)
     raise ValueError('source block too large')
 def plan(nbytes,r=R):
     avail={}
@@ -79,22 +81,60 @@ def plan(nbytes,r=R):
 def crt(res,mods):
     x=0;M=1
     for a,m in zip(res,mods,strict=True):
+        a,m=int(a),int(m)
         if not 0<=a<m:raise ValueError('residue')
         x+=M*(((a-x)%m)*pow(M,-1,m)%m);M*=m
     return x,M
-def _conv(a,b)->Iterable[tuple[int,int]]:
-    p0,p1=0,1;q0,q1=1,0
-    while b:
-        z=a//b;p=z*p1+p0;q=z*q1+q0;yield p,q;p0,p1=p1,p;q0,q1=q1,q;a,b=b,a-z*b
+def dot(u,v):return sum(a*b for a,b in zip(u,v))
+def det(u,v):return u[0]*v[1]-u[1]*v[0]
+def gauss(u,v):
+ while True:
+  if dot(u,u)>dot(v,v):u,v=v,u
+  d=dot(u,u);q=(2*dot(u,v)+d)//(2*d)
+  if q==0:return u,v
+  v=tuple(b-q*a for a,b in zip(u,v))
+def ceildiv(a,b):return -((-a)//b)
+def exact(res,ms,B,t=9):
+ if not 0<=2*t<len(ms):raise ValueError('invalid correction radius')
+ """Unique bounded-distance decoder via exact 2D lattice enumeration.
+ Requires product of the n-2t smallest moduli >= B.
+ """
+ if math.prod(ms[:len(ms)-2*t])<B:raise ValueError('distance assumption')
+ y,M=crt(res,ms)
+ def good(x):return 0<=x<B and sum(x%m!=a for a,m in zip(res,ms,strict=True))<=t
+ if good(y):return (y,)
+ E=math.prod(ms[-t:]) if t else 1;L=B*E
+ u,v=gauss((B,y),(0,M));D=det(u,v)
+ if D<0:v=tuple(-z for z in v);D=-D
+ # w=a*u+b*v in [1,L] x [0,L]; b=det(u,w)/D
+ bs=[det(u,(x,z)) for x in (1,L) for z in (0,L)]
+ out=set()
+ for b in range(ceildiv(min(bs),D),max(bs)//D+1):
+  # Intersect exact constraints on integer a.
+  lo=None;hi=None;valid=True
+  for U,V,low,high in zip(u,v,(1,0),(L,L)):
+   low-=b*V;high-=b*V
+   if U==0:
+    if not low<=0<=high:valid=False;break
+    continue
+   if U<0:U,low,high=-U,-high,-low
+   a0,a1=ceildiv(low,U),high//U
+   lo=a0 if lo is None else max(lo,a0);hi=a1 if hi is None else min(hi,a1)
+  if not valid or lo>hi:continue
+  aa=[a for a in (-1,1) if lo<=a<=hi] if b==0 else range(lo,hi+1)
+  for a in aa:
+   if math.gcd(a,b)!=1:continue
+   w=(a*u[0]+b*v[0],a*u[1]+b*v[1])
+   if w[0]%B:continue
+   e=w[0]//B
+   if not 1<=e<=E or M%e or w[1]%e:continue
+   x=w[1]//e
+   if good(x):out.add(x)
+ return tuple(sorted(out))
+
+
 def robust(res,c:Config):
-    y,M=crt(res,c.moduli); bad=lambda x:sum(x%m!=a for a,m in zip(res,c.moduli,strict=True))
-    if y<c.bound and bad(y)<=c.t:return (y,)
-    out=[];seen=set()
-    for q,e in _conv(y,M):
-        if e<=1 or M%e:continue
-        x=y-q*(M//e)
-        if 0<=x<c.bound and x not in seen and bad(x)<=c.t:out.append(x);seen.add(x)
-    return tuple(out)
+    return exact(res,c.moduli,c.bound,c.t)
 
 def encode_blocks(data,r=R):
     ps=plan(len(data),r); out=[]; off=0
@@ -131,8 +171,13 @@ def templates(clean,cal,attack_order):
     c5=normalize(cal['crop_05']);c10=normalize(cal['crop_10']);mid=normalize(c5+c10);ext=normalize(2*c10-c5)
     return {'crop':np.stack([cn,c5,mid,c10,ext],axis=1),'general':general}
 
-def residue_candidates(received,modulus,j,sequence,key,banks,refs,limit=CANDIDATES):
-    mp=mapping(key,sequence); schedules={i:group_order(key,sequence,i,len(banks[i])) for i in range(8)}; arr=[]; received=np.asarray(received,float)
+def prepare_schedule(sequence,key,banks):
+    # Session-local context: never persist the key or cache it globally.
+    return mapping(key,sequence), {i:group_order(key,sequence,i,len(banks[i])) for i in banks}
+
+def residue_candidates(received,modulus,j,sequence,key,banks,refs,limit=CANDIDATES,*,schedule=None):
+    mp,schedules=prepare_schedule(sequence,key,banks) if schedule is None else schedule
+    arr=[]; received=np.asarray(received,float)
     for sym in range(8):
         base=sym<<6
         if base>=modulus:break
@@ -141,25 +186,61 @@ def residue_candidates(received,modulus,j,sequence,key,banks,refs,limit=CANDIDAT
         arr.extend((base+r,float(scores[r])) for r in range(min(64,modulus-base)))
     arr.sort(key=lambda z:(-z[1],z[0]));return tuple(arr[:limit])
 
+class DecodeFailure(ValueError):
+    def __init__(self, message, diagnostics=None):
+        super().__init__(message)
+        self.diagnostics = diagnostics or {}
+
+
 def _protected_candidates(vector,configs):
+    if len(vector) != sum(c.n for c in configs):
+        raise ValueError('residue vector length')
     off=0; blocks=[]
     for c in configs:
         vals=robust(vector[off:off+c.n],c);off+=c.n
         if not vals:return ()
         blocks.append(tuple(x.to_bytes(c.source_bytes,'big') for x in vals))
     return tuple(b''.join(q) for q in product(*blocks))
+
+
 def decode_lists(lists,configs,key,sequence,width=BEAM_WIDTH,positions_n=BEAM_POSITIONS):
-    if any(not x for x in lists):raise ValueError('empty candidate list')
+    """Evaluate the frozen finite beam, not all possible candidate vectors.
+    Reject distinct authenticated plaintexts in the visited set. Deduplicate
+    vectors and reconstructed ciphertexts; never use ground truth.
+    """
+    mods=tuple(m for c in configs for m in c.moduli)
+    if len(lists)!=len(mods) or not 1<=width<=BEAM_WIDTH or not 0<=positions_n<=BEAM_POSITIONS:
+        raise DecodeFailure('invalid search dimensions')
+    for row,m in zip(lists,mods,strict=True):
+        if not 1<=len(row)<=CANDIDATES:
+            raise DecodeFailure('invalid candidate list')
+        if len({v for v,_ in row})!=len(row) or any(not isinstance(v,(int,np.integer)) or not 0<=v<m or not math.isfinite(score) for v,score in row):
+            raise DecodeFailure('invalid residue or score')
+        if list(row)!=sorted(row,key=lambda z:(-z[1],z[0])):
+            raise DecodeFailure('unsorted candidate list')
     top=[x[0][0] for x in lists]
-    def check(v):
+    seen=set(); protected_seen=set(); accepted={}; first=None
+    diag={'tested':0,'generated':0,'aead_attempts':0,'depth':0}
+    def check(v,depth):
+        nonlocal first
+        diag['generated']+=1
+        v=tuple(v)
+        if v in seen:return
+        seen.add(v);diag['tested']+=1
         for c in _protected_candidates(v,configs):
-            try:return unprotect(c,key,sequence)
-            except (InvalidTag,ValueError):pass
-        return None
-    p=check(top)
-    if p is not None:return p,{'mode':'hard','tested':1,'depth':0}
-    pos=[i for _,i in sorted((x[0][1]-x[1][1],i) for i,x in enumerate(lists) if len(x)>1)[:positions_n]]; beam=[(0.,())];tested=1
+            if c in protected_seen:continue
+            protected_seen.add(c);diag['aead_attempts']+=1
+            try:p=unprotect(c,key,sequence)
+            except InvalidTag:continue
+            if p not in accepted:
+                accepted[p]=depth
+                if first is None:first=depth
+    check(top,0)
+    if len(accepted)>1:raise DecodeFailure('ambiguous authenticated candidates',dict(diag,ambiguous=True))
+    pos=[i for _,i in sorted((x[0][1]-x[1][1],i) for i,x in enumerate(lists) if len(x)>1)[:positions_n]]
+    beam=[(0.,())]
     for depth,i in enumerate(pos,1):
+        diag['depth']=depth
         nxt=[];base=lists[i][0][1]
         for cost,ch in beam:
             nxt.append((cost,ch))
@@ -169,19 +250,35 @@ def decode_lists(lists,configs,key,sequence,width=BEAM_WIDTH,positions_n=BEAM_PO
             if not ch:continue
             v=top.copy()
             for q,rank in ch:v[q]=lists[q][rank][0]
-            tested+=1;p=check(v)
-            if p is not None:return p,{'mode':'beam','tested':tested,'depth':depth}
-    raise ValueError(f'decode failed after {tested} states')
+            check(v,depth)
+        if len(accepted)>1:raise DecodeFailure('ambiguous authenticated candidates',dict(diag,ambiguous=True))
+    if not accepted:raise DecodeFailure('no authenticated candidate',diag)
+    p=next(iter(accepted))
+    return p,dict(diag,mode='hard' if first==0 else 'beam',first_success_depth=first)
+
 
 def decode_embeddings(groups,payload_bytes,sequence,key,banks,hypotheses,r=R):
-    configs=plan(payload_bytes+16,r); mods=tuple(m for c in configs for m in c.moduli)
-    if len(groups)!=len(mods):raise ValueError('group count')
-    errors=[]
+    configs=plan(payload_bytes+16,r);mods=tuple(m for c in configs for m in c.moduli)
+    if len(groups)!=len(mods):raise DecodeFailure('group count')
+    if any(np.asarray(g).ndim!=2 or np.asarray(g).shape[0]!=G or not np.isfinite(g).all() for g in groups):
+        raise DecodeFailure('malformed group')
+    accepted={};errors=[];diagnostics=[]
+    schedule=prepare_schedule(sequence,key,banks)
     for h,refs in enumerate(hypotheses):
-        lists=tuple(residue_candidates(g,m,j,sequence,key,banks,refs) for j,(g,m) in enumerate(zip(groups,mods,strict=True)))
+        lists=tuple(residue_candidates(g,m,j,sequence,key,banks,refs,schedule=schedule) for j,(g,m) in enumerate(zip(groups,mods,strict=True)))
         try:
             p,d=decode_lists(lists,configs,key,sequence)
-            if len(p)!=payload_bytes:raise ValueError('payload length')
-            return p,{**d,'template_hypothesis':h}
-        except ValueError as e:errors.append(str(e))
-    raise ValueError('all template hypotheses failed: '+' | '.join(errors))
+            if len(p)!=payload_bytes:raise DecodeFailure('payload length',d)
+            accepted.setdefault(p,h)
+            diagnostics.append(dict(d,hypothesis=h,success=True))
+        except DecodeFailure as e:
+            diagnostics.append(dict(e.diagnostics,hypothesis=h,success=False))
+            if e.diagnostics.get('ambiguous'):
+                raise DecodeFailure(str(e),{'ambiguous':True,'hypotheses':diagnostics}) from e
+            errors.append(str(e))
+    total={field: (sum(d[field] for d in diagnostics) if diagnostics and all(d.get(field) is not None for d in diagnostics) else None) for field in ('tested','generated','aead_attempts')}
+    total['hypotheses']=diagnostics
+    if len(accepted)>1:raise DecodeFailure('ambiguous hypotheses',dict(total,ambiguous=True))
+    if not accepted:raise DecodeFailure('all template hypotheses failed: '+' | '.join(errors),total)
+    p,h=next(iter(accepted.items()));chosen=next(d for d in diagnostics if d['hypothesis']==h)
+    return p,dict(total,mode=chosen['mode'],depth=chosen['depth'],first_success_depth=chosen['first_success_depth'],template_hypothesis=h)

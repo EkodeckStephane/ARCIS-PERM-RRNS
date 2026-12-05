@@ -1,0 +1,67 @@
+{
+  "scope": "structural audit of reported preflight; not independent reproduction of Colab computation",
+  "report_sha256": "4eaf75cec7daff4ee043a84300f49c3be9700110ab19be3436a13e7307fdde0b",
+  "bundle_sha256": "5a3d6213857f8bcf236a02c93f17312b933851c6b2edd913d91d9506418fbe6d",
+  "report_files_verified": 11,
+  "bundle_files_verified": 31,
+  "modules_verified": 10,
+  "reported_full_checkout_tests": 86,
+  "selected": 7000,
+  "eligible": 11534,
+  "pair_count": 24496500,
+  "near_pairs": 0,
+  "cover_bytes": 812016399,
+  "selection_sha256": "6044368042de359261499275cee3f0f9c8c262492ba4d217541e42385744403d",
+  "guo": {
+    "scope": "development only; PZM magnitude and numerical choices independent, not authors-certified",
+    "images": 2000,
+    "distinct_binary_vectors": 478,
+    "dimensions": 128,
+    "delta": 40,
+    "W": 128,
+    "feature_min": 0.0007805508673651082,
+    "feature_max": 94.31742897628939,
+    "stability_min": 0.996875876123192,
+    "stability_max": 6.239396578248238,
+    "features_sha256": "4eaf7cf6666e30bb70bbaa9f27332f25520e65dd099e67036bc8a9eff14f6dfc",
+    "seconds": 6.381887151000001,
+    "rows": [
+      {
+        "payload_bytes": 8,
+        "images": 9,
+        "exact": true
+      },
+      {
+        "payload_bytes": 32,
+        "images": 33,
+        "exact": true
+      },
+      {
+        "payload_bytes": 64,
+        "images": 65,
+        "exact": true
+      }
+    ],
+    "status": "PASS_SCOPED_DEVELOPMENT"
+  },
+  "numeric_profile": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "Pillow": "11.3.0",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "pytest": "8.4.2",
+    "cryptography": "50.0.2",
+    "reedsolo": "1.7.0"
+  },
+  "voc_archive_sha256": "e14f763270cf193d0b5f74b169f44157a4b0c6efa708f4dd0ff78ee691763bcb",
+  "fresh_authorized": false,
+  "limitations": [
+    "archive and raw matrices not present",
+    "unselected candidate/reference fingerprint lists absent",
+    "no proof of semantic independence",
+    "Guo-Ping independent implementation, three clean development cases only"
+  ]
+}
