@@ -57,3 +57,7 @@ python analysis_tools/audit_results.py \
 ```
 
 Only a complete input state can reconcile the case records to all 16,100 consolidated rows. The full decoder replay, comparator fidelity to the published method and detector retraining are separate claims. Latency here is local computation time. The five banks share the same images, so treating all observations as independent would misstate uncertainty.
+
+## Supplementary V1 experiments
+
+The [supplementary reproducibility directory](../repro/v1_extensions/) covers the equal-image Guo–Ping comparison and the local framed observer. Its lightweight runner uses the archived P4 decisions or the retained descriptors, and a separate CPU dependency profile.

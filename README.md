@@ -15,6 +15,11 @@ Research artifact for manuscript V1. ARCIS transmits short authenticated message
 
 The retained Python namespace is `narcis` to preserve imports and experiment provenance. Only the campaign under the frozen cyclic codebook is evidence for V1.
 
+## Supplementary V1 experiments
+
+The equal-image Guo–Ping comparison and the local framed-observer experiment are
+reproducible with the [supplementary runner and expected tables](repro/v1_extensions/).
+
 ## Quick verification
 
 From the repository root on a CPU host with Python 3.12 or 3.13:

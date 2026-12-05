@@ -1,0 +1,67 @@
+{
+  "frozen_commit": "52e2d5da0fb6547f449b5a2f15a07389bd10f572",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "cryptography": "50.0.0",
+    "Pillow": "13.0.0",
+    "reedsolo": "1.7.0"
+  },
+  "equal_images": {
+    "status": "COMPUTED",
+    "p4_comparator_rows_verified": 840,
+    "guo_rs_trials": 420,
+    "arcis_frozen_rows_joined": 2100,
+    "images_equal_all_trials": true,
+    "same_original_cover_octets_all_trials": false,
+    "guo_comparator_framing": "not specified; cover bytes only",
+    "config": {
+      "8": [
+        [
+          205,
+          24
+        ]
+      ],
+      "32": [
+        [
+          167,
+          24
+        ],
+        [
+          168,
+          24
+        ]
+      ],
+      "64": [
+        [
+          193,
+          27
+        ],
+        [
+          193,
+          27
+        ],
+        [
+          194,
+          26
+        ]
+      ]
+    }
+  },
+  "framed_observer": {
+    "status": "COMPUTED",
+    "captures": 450,
+    "capture_bytes": 19508909533,
+    "models": 18,
+    "split": "workload identifiers, six per size training and four held out, across fixed banks; shared VOC images",
+    "control": "VOC semantic-theme ordered proxy; uniform comparator as sensitivity analysis",
+    "transport_scope": "local application framing, no operational timing or authentic human traffic",
+    "timing_features": false,
+    "hypers": {
+      "logistic_C": 1,
+      "seed": 20261205
+    }
+  }
+}
