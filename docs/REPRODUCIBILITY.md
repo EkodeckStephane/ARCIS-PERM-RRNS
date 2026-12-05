@@ -24,6 +24,13 @@ Obtain the calibrated banks, original VOC image files, frozen receipt, original 
 
 The frozen CPU profile recorded Python 3.13.18, x86-64 AVX2, MKL-DNN enabled, one intra-operation and one inter-operation thread, torch 2.10.0+cpu, torchvision 0.25.0+cpu, NumPy 2.4.6, Pillow 11.3.0, SciPy 1.16.3, pandas 2.2.3 and scikit-learn 1.6.1. The replay also checks the hash of the PyTorch configuration. The released receipt provides the authoritative runtime profile. A profile that differs may still pass the regression suite.
 
+On newer x86-64 CPUs, the PyTorch-reported capability and the CPU kernels chosen by oneDNN can differ. This was observed during independent replay. In particular, setting the PyTorch capability to AVX2 without capping oneDNN on the validation host changed the development bank and observer coefficients. The following settings reproduced the checked encoder prefixes bit for bit, the original development bank and sequence records, and the detector coefficients to within 2.11e-13 on that host. Set these variables before starting Python and record them when reporting a replay.
+
+```sh
+export CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export ATEN_CPU_CAPABILITY=avx2 ONEDNN_MAX_CPU_ISA=AVX2 DNNL_MAX_CPU_ISA=AVX2
+```
+
 The instructions below consume the existing bank state and receipt. Use separate output storage. Each of the five banks must contain its original metadata and clean descriptors. The preparation steps and original Colab orchestration are included in the accompanying archive.
 
 ```sh
