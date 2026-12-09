@@ -1,0 +1,2 @@
+configuration,trials,admissible,exact,representability,exact_rate,conditional_exact,images,cover_bytes,delivered_bits,useful_bits_per_image,useful_bits_per_MiB_cover,images_per_success,source
+Guo L8 + AES-GCM + RS (equal-image extension),420,420,270,1.0,0.6428571428571429,0.6428571428571429,156800,18431164304,74880,0.4775510204081633,4.2600331473883,580.7407407407408,"Existing V1 extension; verified 42 aggregate strata, not new trials"

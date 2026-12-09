@@ -46,3 +46,7 @@ The Guo–Ping comparison is an independent eight-bit candidate implementation. 
 Obtain the original images from [PASCAL VOC](https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/) and [Caltech-101](https://data.caltech.edu/records/mzrjq-6wc02) under their applicable terms. The accompanying reproducibility archive contains consolidated outcomes and observer scores. The original images are obtained from their respective providers. Contact the authors to request retained descriptor caches and other experimental state, subject to the applicable terms.
 
 To cite this artifact, use the manuscript title above, manuscript version V1 and the Git commit used in your analysis. Author order is Stéphane Gaël R. Ekodeck, Arthur Ulrich Ewane, Juvet Karnel Sadié, Vivien Loïck Beyala Kamgang, Serge Alain Ebélé and Chantal Marguerite Mveh-Abia. No publication DOI or software reuse licence has been assigned. The public test keys are deterministic fixtures.
+
+## Extended comparative evaluation
+
+The [extended comparison directory](repro/v1_comparison/) provides the five independent candidate workflows, 8,820 archived observations, the matched workload, numerical replay and derived tables. It complements the frozen ARCIS implementation and the matched-image/observer experiments. The companion supplementary archive is delivered with the manuscript; its complete binary transfer to this repository is pending.
