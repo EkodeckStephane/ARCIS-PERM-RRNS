@@ -1,0 +1,341 @@
+configuration,unit,cap,planned,within_cap,exact_within_cap,exact_rate,admissible_within_cap
+ARCIS,images,8,2100,0,0,0.0,0.0
+ARCIS,images,16,2100,0,0,0.0,0.0
+ARCIS,images,32,2100,0,0,0.0,0.0
+ARCIS,images,64,2100,0,0,0.0,0.0
+ARCIS,images,128,2100,0,0,0.0,0.0
+ARCIS,images,256,2100,700,679,0.3233333333333333,0.3333333333333333
+ARCIS,images,384,2100,1400,1344,0.64,0.6666666666666666
+ARCIS,images,512,2100,1400,1344,0.64,0.6666666666666666
+ARCIS,images,640,2100,2100,2005,0.9547619047619048,1.0
+ARCIS,images,1024,2100,2100,2005,0.9547619047619048,1.0
+ARCIS,MiB_cover,1,2100,0,0,0.0,0.0
+ARCIS,MiB_cover,2,2100,0,0,0.0,0.0
+ARCIS,MiB_cover,4,2100,0,0,0.0,0.0
+ARCIS,MiB_cover,8,2100,0,0,0.0,0.0
+ARCIS,MiB_cover,16,2100,0,0,0.0,0.0
+ARCIS,MiB_cover,24,2100,658,638,0.3038095238095238,0.31333333333333335
+ARCIS,MiB_cover,32,2100,700,679,0.3233333333333333,0.3333333333333333
+ARCIS,MiB_cover,48,2100,1400,1344,0.64,0.6666666666666666
+ARCIS,MiB_cover,64,2100,1722,1646,0.7838095238095238,0.82
+ARCIS,MiB_cover,80,2100,2100,2005,0.9547619047619048,1.0
+Guo L8 native,images,8,420,0,0,0.0,0.0
+Guo L8 native,images,16,420,140,57,0.1357142857142857,0.3333333333333333
+Guo L8 native,images,32,420,140,57,0.1357142857142857,0.3333333333333333
+Guo L8 native,images,64,420,280,91,0.21666666666666667,0.6666666666666666
+Guo L8 native,images,128,420,420,116,0.2761904761904762,1.0
+Guo L8 native,images,256,420,420,116,0.2761904761904762,1.0
+Guo L8 native,images,384,420,420,116,0.2761904761904762,1.0
+Guo L8 native,images,512,420,420,116,0.2761904761904762,1.0
+Guo L8 native,images,640,420,420,116,0.2761904761904762,1.0
+Guo L8 native,images,1024,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,1,420,42,11,0.02619047619047619,0.1
+Guo L8 native,MiB_cover,2,420,140,57,0.1357142857142857,0.3333333333333333
+Guo L8 native,MiB_cover,4,420,280,91,0.21666666666666667,0.6666666666666666
+Guo L8 native,MiB_cover,8,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,16,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,24,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,32,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,48,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,64,420,420,116,0.2761904761904762,1.0
+Guo L8 native,MiB_cover,80,420,420,116,0.2761904761904762,1.0
+Guo L8 aead,images,8,420,0,0,0.0,0.0
+Guo L8 aead,images,16,420,0,0,0.0,0.0
+Guo L8 aead,images,32,420,140,39,0.09285714285714286,0.3333333333333333
+Guo L8 aead,images,64,420,280,65,0.15476190476190477,0.6666666666666666
+Guo L8 aead,images,128,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,images,256,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,images,384,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,images,512,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,images,640,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,images,1024,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,MiB_cover,1,420,0,0,0.0,0.0
+Guo L8 aead,MiB_cover,2,420,0,0,0.0,0.0
+Guo L8 aead,MiB_cover,4,420,140,39,0.09285714285714286,0.3333333333333333
+Guo L8 aead,MiB_cover,8,420,280,65,0.15476190476190477,0.6666666666666666
+Guo L8 aead,MiB_cover,16,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,MiB_cover,24,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,MiB_cover,32,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,MiB_cover,48,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,MiB_cover,64,420,420,83,0.1976190476190476,1.0
+Guo L8 aead,MiB_cover,80,420,420,83,0.1976190476190476,1.0
+Guo L9 native,images,8,420,0,0,0.0,0.0
+Guo L9 native,images,16,420,140,57,0.1357142857142857,0.3333333333333333
+Guo L9 native,images,32,420,280,86,0.20476190476190476,0.6666666666666666
+Guo L9 native,images,64,420,420,108,0.2571428571428571,1.0
+Guo L9 native,images,128,420,420,108,0.2571428571428571,1.0
+Guo L9 native,images,256,420,420,108,0.2571428571428571,1.0
+Guo L9 native,images,384,420,420,108,0.2571428571428571,1.0
+Guo L9 native,images,512,420,420,108,0.2571428571428571,1.0
+Guo L9 native,images,640,420,420,108,0.2571428571428571,1.0
+Guo L9 native,images,1024,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,1,420,14,7,0.016666666666666666,0.03333333333333333
+Guo L9 native,MiB_cover,2,420,140,57,0.1357142857142857,0.3333333333333333
+Guo L9 native,MiB_cover,4,420,280,86,0.20476190476190476,0.6666666666666666
+Guo L9 native,MiB_cover,8,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,16,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,24,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,32,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,48,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,64,420,420,108,0.2571428571428571,1.0
+Guo L9 native,MiB_cover,80,420,420,108,0.2571428571428571,1.0
+Guo L9 aead,images,8,420,0,0,0.0,0.0
+Guo L9 aead,images,16,420,0,0,0.0,0.0
+Guo L9 aead,images,32,420,140,37,0.0880952380952381,0.3333333333333333
+Guo L9 aead,images,64,420,280,57,0.1357142857142857,0.6666666666666666
+Guo L9 aead,images,128,420,420,84,0.2,1.0
+Guo L9 aead,images,256,420,420,84,0.2,1.0
+Guo L9 aead,images,384,420,420,84,0.2,1.0
+Guo L9 aead,images,512,420,420,84,0.2,1.0
+Guo L9 aead,images,640,420,420,84,0.2,1.0
+Guo L9 aead,images,1024,420,420,84,0.2,1.0
+Guo L9 aead,MiB_cover,1,420,0,0,0.0,0.0
+Guo L9 aead,MiB_cover,2,420,0,0,0.0,0.0
+Guo L9 aead,MiB_cover,4,420,140,37,0.0880952380952381,0.3333333333333333
+Guo L9 aead,MiB_cover,8,420,280,57,0.1357142857142857,0.6666666666666666
+Guo L9 aead,MiB_cover,16,420,420,84,0.2,1.0
+Guo L9 aead,MiB_cover,24,420,420,84,0.2,1.0
+Guo L9 aead,MiB_cover,32,420,420,84,0.2,1.0
+Guo L9 aead,MiB_cover,48,420,420,84,0.2,1.0
+Guo L9 aead,MiB_cover,64,420,420,84,0.2,1.0
+Guo L9 aead,MiB_cover,80,420,420,84,0.2,1.0
+Meng BA aead,images,8,420,0,0,0.0,0.0
+Meng BA aead,images,16,420,0,0,0.0,0.0
+Meng BA aead,images,32,420,140,119,0.2833333333333333,0.3333333333333333
+Meng BA aead,images,64,420,280,225,0.5357142857142857,0.6666666666666666
+Meng BA aead,images,128,420,420,309,0.7357142857142858,1.0
+Meng BA aead,images,256,420,420,309,0.7357142857142858,1.0
+Meng BA aead,images,384,420,420,309,0.7357142857142858,1.0
+Meng BA aead,images,512,420,420,309,0.7357142857142858,1.0
+Meng BA aead,images,640,420,420,309,0.7357142857142858,1.0
+Meng BA aead,images,1024,420,420,309,0.7357142857142858,1.0
+Meng BA aead,MiB_cover,1,420,0,0,0.0,0.0
+Meng BA aead,MiB_cover,2,420,0,0,0.0,0.0
+Meng BA aead,MiB_cover,4,420,140,119,0.2833333333333333,0.3333333333333333
+Meng BA aead,MiB_cover,8,420,280,225,0.5357142857142857,0.6666666666666666
+Meng BA aead,MiB_cover,16,420,420,309,0.7357142857142858,1.0
+Meng BA aead,MiB_cover,24,420,420,309,0.7357142857142858,1.0
+Meng BA aead,MiB_cover,32,420,420,309,0.7357142857142858,1.0
+Meng BA aead,MiB_cover,48,420,420,309,0.7357142857142858,1.0
+Meng BA aead,MiB_cover,64,420,420,309,0.7357142857142858,1.0
+Meng BA aead,MiB_cover,80,420,420,309,0.7357142857142858,1.0
+Meng BA native,images,8,420,140,134,0.319047619047619,0.3333333333333333
+Meng BA native,images,16,420,140,134,0.319047619047619,0.3333333333333333
+Meng BA native,images,32,420,280,240,0.5714285714285714,0.6666666666666666
+Meng BA native,images,64,420,420,317,0.7547619047619047,1.0
+Meng BA native,images,128,420,420,317,0.7547619047619047,1.0
+Meng BA native,images,256,420,420,317,0.7547619047619047,1.0
+Meng BA native,images,384,420,420,317,0.7547619047619047,1.0
+Meng BA native,images,512,420,420,317,0.7547619047619047,1.0
+Meng BA native,images,640,420,420,317,0.7547619047619047,1.0
+Meng BA native,images,1024,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,1,420,98,92,0.21904761904761905,0.23333333333333334
+Meng BA native,MiB_cover,2,420,140,134,0.319047619047619,0.3333333333333333
+Meng BA native,MiB_cover,4,420,238,202,0.48095238095238096,0.5666666666666667
+Meng BA native,MiB_cover,8,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,16,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,24,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,32,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,48,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,64,420,420,317,0.7547619047619047,1.0
+Meng BA native,MiB_cover,80,420,420,317,0.7547619047619047,1.0
+Meng original aead,images,8,420,0,0,0.0,0.0
+Meng original aead,images,16,420,0,0,0.0,0.0
+Meng original aead,images,32,420,140,60,0.14285714285714285,0.3333333333333333
+Meng original aead,images,64,420,280,120,0.2857142857142857,0.6666666666666666
+Meng original aead,images,128,420,420,176,0.41904761904761906,1.0
+Meng original aead,images,256,420,420,176,0.41904761904761906,1.0
+Meng original aead,images,384,420,420,176,0.41904761904761906,1.0
+Meng original aead,images,512,420,420,176,0.41904761904761906,1.0
+Meng original aead,images,640,420,420,176,0.41904761904761906,1.0
+Meng original aead,images,1024,420,420,176,0.41904761904761906,1.0
+Meng original aead,MiB_cover,1,420,0,0,0.0,0.0
+Meng original aead,MiB_cover,2,420,0,0,0.0,0.0
+Meng original aead,MiB_cover,4,420,140,60,0.14285714285714285,0.3333333333333333
+Meng original aead,MiB_cover,8,420,280,120,0.2857142857142857,0.6666666666666666
+Meng original aead,MiB_cover,16,420,420,176,0.41904761904761906,1.0
+Meng original aead,MiB_cover,24,420,420,176,0.41904761904761906,1.0
+Meng original aead,MiB_cover,32,420,420,176,0.41904761904761906,1.0
+Meng original aead,MiB_cover,48,420,420,176,0.41904761904761906,1.0
+Meng original aead,MiB_cover,64,420,420,176,0.41904761904761906,1.0
+Meng original aead,MiB_cover,80,420,420,176,0.41904761904761906,1.0
+Meng original native,images,8,420,0,0,0.0,0.0
+Meng original native,images,16,420,140,60,0.14285714285714285,0.3333333333333333
+Meng original native,images,32,420,140,60,0.14285714285714285,0.3333333333333333
+Meng original native,images,64,420,280,120,0.2857142857142857,0.6666666666666666
+Meng original native,images,128,420,420,172,0.4095238095238095,1.0
+Meng original native,images,256,420,420,172,0.4095238095238095,1.0
+Meng original native,images,384,420,420,172,0.4095238095238095,1.0
+Meng original native,images,512,420,420,172,0.4095238095238095,1.0
+Meng original native,images,640,420,420,172,0.4095238095238095,1.0
+Meng original native,images,1024,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,1,420,98,42,0.1,0.23333333333333334
+Meng original native,MiB_cover,2,420,140,60,0.14285714285714285,0.3333333333333333
+Meng original native,MiB_cover,4,420,224,96,0.22857142857142856,0.5333333333333333
+Meng original native,MiB_cover,8,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,16,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,24,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,32,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,48,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,64,420,420,172,0.4095238095238095,1.0
+Meng original native,MiB_cover,80,420,420,172,0.4095238095238095,1.0
+Zhou aead,images,8,420,0,0,0.0,0.0
+Zhou aead,images,16,420,0,0,0.0,0.0
+Zhou aead,images,32,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,64,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,128,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,256,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,384,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,512,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,640,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,images,1024,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,1,420,0,0,0.0,0.0
+Zhou aead,MiB_cover,2,420,0,0,0.0,0.0
+Zhou aead,MiB_cover,4,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,8,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,16,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,24,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,32,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,48,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,64,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou aead,MiB_cover,80,420,14,6,0.014285714285714285,0.03333333333333333
+Zhou native,images,8,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,16,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,32,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,64,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,128,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,256,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,384,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,512,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,640,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,images,1024,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,1,420,42,22,0.05238095238095238,0.1
+Zhou native,MiB_cover,2,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,4,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,8,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,16,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,24,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,32,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,48,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,64,420,56,29,0.06904761904761905,0.13333333333333333
+Zhou native,MiB_cover,80,420,56,29,0.06904761904761905,0.13333333333333333
+DenseNet Keras BA aead,images,8,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,16,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,32,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,64,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,128,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,256,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,384,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,512,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,640,420,0,0,0.0,0.0
+DenseNet Keras BA aead,images,1024,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,1,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,2,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,4,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,8,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,16,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,24,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,32,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,48,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,64,420,0,0,0.0,0.0
+DenseNet Keras BA aead,MiB_cover,80,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,8,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,16,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,32,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,64,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,128,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,256,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,384,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,512,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,640,420,0,0,0.0,0.0
+DenseNet Keras BA native,images,1024,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,1,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,2,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,4,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,8,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,16,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,24,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,32,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,48,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,64,420,0,0,0.0,0.0
+DenseNet Keras BA native,MiB_cover,80,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,8,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,16,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,32,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,64,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,128,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,256,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,384,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,512,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,640,420,0,0,0.0,0.0
+DenseNet Keras original aead,images,1024,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,1,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,2,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,4,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,8,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,16,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,24,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,32,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,48,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,64,420,0,0,0.0,0.0
+DenseNet Keras original aead,MiB_cover,80,420,0,0,0.0,0.0
+DenseNet Keras original native,images,8,420,0,0,0.0,0.0
+DenseNet Keras original native,images,16,420,0,0,0.0,0.0
+DenseNet Keras original native,images,32,420,0,0,0.0,0.0
+DenseNet Keras original native,images,64,420,0,0,0.0,0.0
+DenseNet Keras original native,images,128,420,0,0,0.0,0.0
+DenseNet Keras original native,images,256,420,0,0,0.0,0.0
+DenseNet Keras original native,images,384,420,0,0,0.0,0.0
+DenseNet Keras original native,images,512,420,0,0,0.0,0.0
+DenseNet Keras original native,images,640,420,0,0,0.0,0.0
+DenseNet Keras original native,images,1024,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,1,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,2,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,4,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,8,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,16,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,24,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,32,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,48,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,64,420,0,0,0.0,0.0
+DenseNet Keras original native,MiB_cover,80,420,0,0,0.0,0.0
+LTCS aead,images,8,420,0,0,0.0,0.0
+LTCS aead,images,16,420,0,0,0.0,0.0
+LTCS aead,images,32,420,0,0,0.0,0.0
+LTCS aead,images,64,420,0,0,0.0,0.0
+LTCS aead,images,128,420,0,0,0.0,0.0
+LTCS aead,images,256,420,0,0,0.0,0.0
+LTCS aead,images,384,420,0,0,0.0,0.0
+LTCS aead,images,512,420,0,0,0.0,0.0
+LTCS aead,images,640,420,0,0,0.0,0.0
+LTCS aead,images,1024,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,1,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,2,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,4,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,8,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,16,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,24,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,32,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,48,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,64,420,0,0,0.0,0.0
+LTCS aead,MiB_cover,80,420,0,0,0.0,0.0
+LTCS native,images,8,420,0,0,0.0,0.0
+LTCS native,images,16,420,0,0,0.0,0.0
+LTCS native,images,32,420,0,0,0.0,0.0
+LTCS native,images,64,420,0,0,0.0,0.0
+LTCS native,images,128,420,0,0,0.0,0.0
+LTCS native,images,256,420,0,0,0.0,0.0
+LTCS native,images,384,420,0,0,0.0,0.0
+LTCS native,images,512,420,0,0,0.0,0.0
+LTCS native,images,640,420,0,0,0.0,0.0
+LTCS native,images,1024,420,0,0,0.0,0.0
+LTCS native,MiB_cover,1,420,0,0,0.0,0.0
+LTCS native,MiB_cover,2,420,0,0,0.0,0.0
+LTCS native,MiB_cover,4,420,0,0,0.0,0.0
+LTCS native,MiB_cover,8,420,0,0,0.0,0.0
+LTCS native,MiB_cover,16,420,0,0,0.0,0.0
+LTCS native,MiB_cover,24,420,0,0,0.0,0.0
+LTCS native,MiB_cover,32,420,0,0,0.0,0.0
+LTCS native,MiB_cover,48,420,0,0,0.0,0.0
+LTCS native,MiB_cover,64,420,0,0,0.0,0.0
+LTCS native,MiB_cover,80,420,0,0,0.0,0.0
