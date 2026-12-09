@@ -1,0 +1,11 @@
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[node distance=7mm and 7mm, every node/.style={font=\small}, block/.style={draw=blue!45!black,rounded corners=2pt,fill=blue!4,align=center,minimum height=11mm,text width=30mm}, arrow/.style={-{Latex[length=2mm]},thick}]
+\node[block] (p) {Message};
+\node[block,right=of p] (e) {Authenticated\\ciphertext};
+\node[block,right=of e] (r) {RRNS\\symbols};
+\node[block,right=of r] (g) {Image-group\\selection/order};
+\node[block,below=13mm of g] (t) {Visual\\channel};
+\node[block,left=of t] (v) {Visual symbol\\candidates};
+\node[block,left=of v] (d) {Exact residue\\reconstruction};
+\node[block,left=of d] (a) {Authenticate\\or reject};
+\draw[arrow] (p)--(e);\draw[arrow] (e)--(r);\draw[arrow] (r)--(g);\draw[arrow] (g)--(t);\draw[arrow] (t)--(v);\draw[arrow] (v)--(d);\draw[arrow] (d)--(a);
+\end{tikzpicture}}

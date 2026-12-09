@@ -49,4 +49,4 @@ To cite this artifact, use the manuscript title above, manuscript version V1 and
 
 ## Extended comparative evaluation
 
-The [extended comparison directory](repro/v1_comparison/) provides the five independent candidate workflows, 8,820 archived observations, the matched workload, numerical replay and derived tables. It complements the frozen ARCIS implementation and the matched-image/observer experiments. The companion supplementary archive is delivered with the manuscript; its complete binary transfer to this repository is pending.
+The [extended comparison directory](repro/v1_comparison/) provides the five independent candidate workflows, 8,820 archived observations, the matched workload, numerical replay and derived tables. It complements the frozen ARCIS implementation and the matched-image/observer experiments. The [complete companion supplementary archive](repro/supplementary/ARCIS_V1_ESM_1.zip) accompanies the manuscript; its [SHA-256 checksum](repro/supplementary/SHA256SUMS.txt) verifies the exact distributed ZIP.
