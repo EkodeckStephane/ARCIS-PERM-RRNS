@@ -1,0 +1,21 @@
+{
+  "scope": "exact symbol and identity map reconstruction: archived aggregate counts exhaust all errors located in hash-verified fragments; actual RS decode and AES-GCM verification; fixed first-level representatives; no fresh visual retrieval",
+  "verified_fragments": 90,
+  "direct_queries": 357,
+  "forced_correct_queries": 5705,
+  "all_queries": 6062,
+  "wrong_queries": 57,
+  "original_rows_verified": 1680,
+  "authenticated_replay": 420,
+  "blocks": 840,
+  "total_errors": 207,
+  "total_erasures": 1109,
+  "max_errors_plus_erasures_per_block": 9,
+  "minimum_conservative_slack": 65,
+  "images": 156800,
+  "cover_bytes": 19378015636,
+  "bits": 116480,
+  "repeat_images": 78610,
+  "full_rotation_policy": "outside this experiment",
+  "source_sha256": "bd0f9d8466ed46770dcf017c811f5c57a19508b1811067650d26212469bd0fdf"
+}

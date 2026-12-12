@@ -1,0 +1,2 @@
+# ARCIS V1 corrective replay and provenance
+The consolidated supplement is [here](../supplementary/ARCIS_V1_ESM_1_R12.zip). Verify it using [SHA-256](../supplementary/SHA256_R12.txt). The nested R12 evidence contains the complete replay, verified source fragments, reconstructed training memberships, corpus fingerprints and scripts. Historical campaign archives remain intact. The revised Figure 7 source is `sota_frontier.tex`.
